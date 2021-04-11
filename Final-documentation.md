@@ -1,0 +1,1 @@
+[Final documentation](https://github.com/KrzysztofKumka/Audio-analysis-and-MIDI-generation/blob/main/DL_MIDI_documentation.pdf)
