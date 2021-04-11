@@ -7,6 +7,10 @@ In order to create MIDI controller our team decided to use Arduino UNO in specif
 * Male jumper wires.
 * Button.
 
+
+![Arduino connection scheme](https://github.com/KrzysztofKumka/Audio-analysis-and-MIDI-generation/blob/main/arduino_scheme.png)
+
+
 The idea of this connection is to allow sending MIDI sequence from Arduino UNO to digital audio workstation.
 
 2. **SOFTWARE ARCHITECTURE**
