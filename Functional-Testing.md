@@ -1,0 +1,1 @@
+PDF file with planned functional and non-functional tests: [Functional Testing DL2020](https://github.com/KrzysztofKumka/Audio-analysis-and-MIDI-generation/blob/main/functional_testing_DL2020.pdf)
