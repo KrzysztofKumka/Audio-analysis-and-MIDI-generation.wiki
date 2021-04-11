@@ -4,16 +4,19 @@ In this project the team wants to give a functioning device that helps musicians
 
 
 **Scope:**
+
 This project should cover area of basic audio analyses, software development and small portion of hardware.
 Success Criteria:
 We have to achieve working product - that means the device that can convert prepared audiofile and generate MIDI sequence file.
 
 
 **Actions:**
+
 Creating script that can properly analyse audiofiles. Chosing frequencies with their gain and point in time and write a piece of code that generates MIDI seuqences. Controling Arduino device with python to send physical MIDI signals. Programing Arduino to work as MIDI device. Ordering special equipment to send MIDI signals from Arduino.
 
 
 **Team:**
+
 Krzysztof Kumka - Team member,  MIDI anayst
 Filip Imiela -  Team member, Scrum Master, DSP analyst
 **Stakeholders:**
@@ -22,12 +25,14 @@ Entertainment
 
 
 **Users:**
+
 Musicians and producers
 Team members
 Students who want to improve that project
 
 
 **Resources:**
+
 Team
 Equipment - Recording devices, musical instruments, Arduino board, audio workstation
 Constraints:
@@ -39,6 +44,7 @@ We can overcome this limations and barriers by good planing certain activities t
 
 
 **Risk:**
+
 Failure to deliver additional Arduino components on time,
 Problems caused by remote communication between team members,
 Problem with delivered sounds that are more real, which includes noise or ambient sounds, not
